@@ -1,0 +1,110 @@
+:root {
+  /* Le rose bonbon du haut */
+  --rose-light: #ff7eb3;
+  /* Le rose saumon du bas */
+  --rose-dark: #ff758c;
+  /* Le violet pour la bannière de droite */
+  --purple-light: #e5b2ff;
+  /* Le fond de page très pâle */
+  --bg-pink: #fff5f7;
+}
+
+body {
+    font-family: sans-serif;
+    /* On ajoute les -- et le ; */
+    background-color: var(--bg-pink);
+    color: black
+}
+
+.calendar-column {
+  grid-column: span 4;
+}
+
+.calendar-card {
+  width: 350px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calendar{
+    background: linear-gradient(to right, #f472b6, #fb7185);
+    color: white;
+    padding: 20px;
+}
+
+.calendar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.btn-nav {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.btn-nav:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.grid-7 {
+    display: grid;
+    /* C'est cette ligne qui force l'alignement horizontal sur 7 colonnes */
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    width: 100%;
+}
+
+.day-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+}
+
+/* 1. Supprime le contour noir sur TOUS les boutons de jour */
+.day-btn:focus,
+.day-btn:active {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none; /* Supprime l'ombre par défaut s'il y en a une */
+}
+
+/* 2. Ré-applique l'ombre blanche uniquement pour le bouton sélectionné */
+.day-btn.selected {
+  outline: none !important;
+  border: none !important;
+  background-color: white !important;
+  color: #ff6b95 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15) !important; /* L'ombre douce de l'image */
+}
+
+.booking-container{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.form-column{
+    text-align: left;
+
+}
